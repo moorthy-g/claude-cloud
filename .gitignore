@@ -1,0 +1,24 @@
+# OS / editor
+.DS_Store
+*.swp
+.vscode/
+.idea/
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Local Claude settings
+.claude/settings.local.json
+
+# Build / deps / caches
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+dist/
+build/
+*.log
+tmp/
